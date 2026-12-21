@@ -1,6 +1,7 @@
 {
   "name": "yunling-platform",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE",
   "workspaces": [
     "apps/web"
   ],
